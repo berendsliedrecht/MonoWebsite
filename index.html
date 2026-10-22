@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MonoApps</title>
+<meta name="description" content="Calm black-and-white apps for the Mudita Kompakt e-ink phone, built with Mudita Mindful Design.">
+<style>
+  :root { color-scheme: light; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #fff;
+    color: #000;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 5rem;
+  }
+  header { margin-bottom: 1rem; }
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+  }
+  .intro {
+    margin: 1.5rem 0 3rem;
+  }
+  .intro p + p { margin-top: 0.75rem; }
+  ul.apps { list-style: none; }
+  ul.apps li {
+    padding: 1.5rem 0;
+    border-bottom: 2px dotted #000;
+  }
+  ul.apps li:first-child { border-top: 2px dotted #000; }
+  .app-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .app-head a {
+    color: #000;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .app-head a:hover, .app-head a:focus-visible { text-decoration: underline; }
+  .label { font-size: 0.9rem; }
+  ul.apps p { margin-top: 0.4rem; }
+  footer { margin-top: 3rem; }
+  footer a {
+    display: inline-block;
+    border: 2px solid #000;
+    border-radius: 12px;
+    padding: 0.6rem 1.1rem;
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  footer a:hover, footer a:focus-visible { text-decoration: underline; }
+  footer p { margin-top: 1.25rem; }
+  a:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>MonoApps</h1>
+  </header>
+
+  <div class="intro">
+    <p>Apps for the <a href="https://mudita.com/products/phones/mudita-kompakt/" style="color:#000">Mudita Kompakt</a>, a 4.3&Prime; black-and-white e-ink phone. Everything is built with MMD (Mudita Mindful Design): pure black on pure white, no animations, no trackers, and no network access unless the app's purpose needs it.</p>
+    <p>Each app installs under its plain name, so MonoClock shows on the launcher as Clock. APKs are on each project's releases page.</p>
+  </div>
+
+  <ul class="apps">
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoClock">MonoClock</a><span class="label">shows as Clock</span></div>
+      <p>Alarms, a countdown timer and a stopwatch. Scheduling goes through Android's own alarm service, so alarms ring on time even when the phone sleeps.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoContacts">MonoContacts</a><span class="label">shows as Contacts</span></div>
+      <p>An address book that recreates the stock MuditaOS contacts app. It works on the phone's own contact database, so sync apps like DAVx5 work with it.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoFiles">MonoFiles</a><span class="label">shows as Files</span></div>
+      <p>A file browser for the phone storage and SD card. Create, rename, copy, move and delete files, and open them in the app that handles them.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoLights">MonoLights</a><span class="label">shows as Lights</span></div>
+      <p>A remote for Philips Hue lights. It talks directly to the Hue Bridge on your own Wi-Fi and never contacts a server on the internet.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoMail">MonoMail</a><span class="label">shows as Mail</span></div>
+      <p>An email app: a fork of Thunderbird for Android with a black-and-white interface made for the e-ink screen.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoMusic">MonoMusic</a><span class="label">shows as Music</span></div>
+      <p>A music player for files stored on the phone, with optional streaming from Tidal.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoNonogram">MonoNonogram</a><span class="label">shows as Nonogram</span></div>
+      <p>Randomly generated nonogram puzzles in three sizes, each with a guaranteed unique solution. Fully offline, with quiet solve stats.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoNotes">MonoNotes</a><span class="label">shows as Notes</span></div>
+      <p>Plain-text notes and tickable checklists. No accounts, no sync, no permissions; nothing ever leaves the device.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoPark">MonoPark</a><span class="label">shows as Park</span></div>
+      <p>Starts paid-parking sessions by SMS through SMSParking: type a zone, pick a vehicle, and watch the live session timer.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoPhone">MonoPhone</a><span class="label">shows as Phone</span></div>
+      <p>A dialer that recreates the stock MuditaOS phone app: favorites, recents, contacts and a keypad, on Android's normal telephony.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoReader">MonoReader</a><span class="label">shows as Reader</span></div>
+      <p>An RSS and Atom reader. Subscribe to feeds by URL and read articles as clean plain text: no account, no images, no tracking.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoRide">MonoRide</a><span class="label">shows as Ride</span></div>
+      <p>Records bike rides and shows how much of your city you have ridden, street by street. Made for riding every street in your city.</p>
+    </li>
+    <li>
+      <div class="app-head"><a href="https://github.com/berendsliedrecht/MonoTransit">MonoTransit</a><span class="label">shows as Transit</span></div>
+      <p>A door-to-door public transit planner with calm leg-by-leg trip overviews, powered by the community-run Transitous service.</p>
+    </li>
+  </ul>
+
+  <footer>
+    <a href="https://github.com/sponsors/berendsliedrecht">Sponsor this work</a>
+    <p>Made by <a href="https://github.com/berendsliedrecht" style="border:none;padding:0;border-radius:0;text-decoration:underline;font-weight:400">Berend Sliedrecht</a>. All apps are open source.</p>
+  </footer>
+</main>
+</body>
+</html>
